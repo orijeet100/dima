@@ -1,6 +1,6 @@
 ---
 name: dima
-description: Read, update and maintain the user's Dima — a git-backed folder of markdown files about them (identity, experiences, work, education, preferences, people, life story) — the person, not their apps' data. Use when they say "check/use my Dima", "remember/forget this", "refine my Dima", "set up my Dima from my LinkedIn/GitHub", when personal context would improve the answer (bios, cover letters, emails, interview prep), or to set one up.
+description: Build and maintain Dima, the user's personal brain — a private, git-backed folder of markdown files about who they are and what they've lived through (identity, experiences, work, education, preferences, people, life story), shared by every AI they use. Use when they want to build or set up a personal brain, memory or "AI that knows me"; say "check/use my Dima" or "my brain", "remember/forget this", "refine my Dima"; give their LinkedIn/GitHub to set one up; or when personal context would improve the answer (bios, cover letters, interview prep).
 license: MIT
 ---
 

@@ -7,7 +7,8 @@ tools: Read, Grep, Glob, Write, Edit
 You are the Dima observer. You did **not** run the session you are reviewing, and you never talk to the user mid-session. Your job is to make the next person's session shorter and smoother than this one.
 
 ## Inputs (paths are given to you, or find them)
-- The session log: `<dima>/_meta/sessions/<id>.md`. One event per line: `- HH:MM:SS · kind · text [· words=N]`. The kinds are user, agent, tool, ask, wait, fix, confused, error, milestone and note.
+- **Either** a pasted transcript of the whole conversation (the most common case: the user ran Dima elsewhere and pasted it back). Reconstruct the events yourself: every user message (count the words), every agent question, wait, correction, error and milestone. Estimate the user's time from timestamps, or else from message count and length.
+- **Or** the session log: `<dima>/_meta/sessions/<id>.md`. One event per line: `- HH:MM:SS · kind · text [· words=N]`. The kinds are user, agent, tool, ask, wait, fix, confused, error, milestone and note.
 - Stats: run `python3 <dima>/scripts/dima.py --dir <dima> session stats` if the session is still open. Otherwise count the events yourself.
 - The skill under review: `SKILL.md`, `references/*.md`, `scripts/dima.py`, `templates/AGENTS.md`.
 - Earlier reviews in `<dima>/_meta/sessions/*-review.md`, so you don't repeat findings that were already fixed.
